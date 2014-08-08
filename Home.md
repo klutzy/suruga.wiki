@@ -56,8 +56,14 @@
 -   [no-gmtunixtime]
     -   TLS 1.2 has `gmtunixtime` field but the value is not important
 -   [TLS Curve25519 draft][tls-curve25519-05]
--   [false start][falsestart-00]
+-   [false start][falsestart-00]: 1-RTT for full handshake
     -   [disabled][falsestart-agl] due to compatibility issues
+-   [application layer protocol negotiation](http://tools.ietf.org/html/draft-ietf-tls-applayerprotoneg-05)
+-   [channel id](http://tools.ietf.org/html/draft-balfanz-tls-channelid-01)
+    -   implemented in boringssl
+-   [fallback SCSV](http://tools.ietf.org/html/draft-bmoeller-tls-downgrade-scsv-01)
+-   [padding](http://tools.ietf.org/html/draft-agl-tls-padding-03)
+-   [EtM](http://tools.ietf.org/html/draft-ietf-tls-encrypt-then-mac-03)
 
 # cryptographic algorithms
 
