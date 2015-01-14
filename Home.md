@@ -64,6 +64,7 @@
 -   [fallback SCSV](http://tools.ietf.org/html/draft-bmoeller-tls-downgrade-scsv-01)
 -   [padding](http://tools.ietf.org/html/draft-agl-tls-padding-03)
 -   [EtM](http://tools.ietf.org/html/draft-ietf-tls-encrypt-then-mac-03)
+-   [prohibiting rc4](http://tools.ietf.org/html/draft-ietf-tls-prohibiting-rc4-01)
 
 # cryptographic algorithms
 
